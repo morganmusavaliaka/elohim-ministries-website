@@ -1,0 +1,10 @@
+# Full-size original photos stay on the laptop only
+images/originals/
+
+# System files
+Thumbs.db
+.DS_Store
+
+# For later, back-end work
+node_modules/
+.env

@@ -1,0 +1,97 @@
+:root {
+  --black: #111111;
+  --gold: #c9a227;
+  --text: #222222;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a { text-decoration: none; }
+ul { list-style: none; }
+
+.site-header {
+  background: var(--black);
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--gold);
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.brand-logo { width: 72px; height: 72px; border-radius: 50%; }
+
+.site-nav ul { display: flex; flex-wrap: wrap; gap: 1rem; }
+.site-nav a { color: #fff; font-size: 0.95rem; }
+.site-nav a:hover { color: var(--gold); }
+
+.hero {
+  background: var(--black);
+  color: #fff;
+  text-align: center;
+  padding: 4rem 1.25rem;
+}
+.hero-kicker { color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-size: 0.85rem; }
+.hero h1 { font-size: 2rem; margin: 0.5rem 0 1rem; line-height: 1.2; }
+.hero-text { max-width: 36rem; margin: 0 auto 2rem; color: #ddd; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+
+.btn { padding: 0.8rem 1.6rem; border-radius: 4px; font-weight: bold; display: inline-block; }
+.btn-primary { background: var(--gold); color: var(--black); }
+.btn-secondary { border: 2px solid var(--gold); color: var(--gold); }
+.btn:hover { opacity: 0.85; }
+
+@media (min-width: 768px) {
+  .hero { padding: 6rem 2rem; }
+  .hero h1 { font-size: 3rem; }
+}
+
+.hero-logo {
+    display: block;
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+}
+
+/* Hero: photo on small screens */
+.hero-photo img {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  margin: 2rem auto 0;
+  border: 3px solid var(--gold);
+  border-radius: 8px;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  object-position: center bottom;
+}
+
+/* Hero: text and photo side by side on bigger screens */
+@media (min-width: 768px) {
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+    text-align: left;
+  }
+  .hero-text { margin: 0 0 2rem; }
+  .hero-actions { justify-content: flex-start; }
+  .hero-photo img { margin: 0 auto; max-width: 380px; }
+}

@@ -95,3 +95,41 @@ ul { list-style: none; }
   .hero-actions { justify-content: flex-start; }
   .hero-photo img { margin: 0 auto; max-width: 380px; }
 }
+
+/* About Section */
+
+.about { background: #f7f4ec; color: #222; padding: 4rem 1.25rem; }
+.about-inner { max-width: 64rem; margin: 0 auto; text-align: center;}
+.section-kicker { color: #8a6a10; text-transform: uppercase; letter-spacing: 2px; font-size: 0.85rem; }
+.about h2 { font-size: 2rem; margin: 0.5rem 0.1rem; line-height: 1.2;}
+.about-intro { max-width: 40rem; margin: 0 auto 2.5rem; }
+
+.about-photo { margin: 0 auto 2.5rem; max-width: 52rem; }
+.about-photo img { 
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 30%;
+  border: 3px solid var(--gold);
+  border-radius: 8px;
+}
+
+.about-cards { display: grid; gap: 1.5rem;}
+.about-card { 
+  background: #fff;
+  border-top: 4px solid var(--gold);
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: left;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.about-card h3 { margin: 0 0 0.5rem;}
+.about-card p { margin: 0;}
+
+@media (min-width: 768px) {
+  .about { padding: 6rem 2rem;}
+  .about h2 { font-size: 2.5rem;}
+  .about-cards { grid-template-columns: repeat(3, 1fr);}
+}

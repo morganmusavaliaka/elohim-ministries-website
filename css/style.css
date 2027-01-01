@@ -133,3 +133,59 @@ ul { list-style: none; }
   .about h2 { font-size: 2.5rem;}
   .about-cards { grid-template-columns: repeat(3, 1fr);}
 }
+
+/* Services Section */
+
+.services { background: var(--black); color: #fff; padding: 4rem 1.25rem;}
+.services-inner { max-width: 64rem; margin: 0 auto; text-align: center;}
+.services .section-kicker { color: var(--gold);}
+.services h2 { font-size: 2rem; margin: 0.5rem 0.1rem; line-height: 1.2;}
+.services-intro { max-width: 40rem; margin: 0 auto 2.5rem; color: #ddd;}
+
+.service-cards { display: grid; gap: 1.5rem;}
+.service-card {
+  background: #1c1c1c;
+  border-top: 4px solid var(--gold);
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.service-card h3 { color: var(--gold); margin: 0 0 0.5rem;}
+.service-card p { margin: 0; color: #ddd;}
+.service-card .service-time { color: #fff; font-weight: bold; margin-bottom: 0.5rem;}
+
+.services-note { margin: 2rem 0 1rem; color: #ddd;}
+
+/* Services: tall video in feartured card */
+.service-video {
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 9 / 16;
+  margin: 0 auto 1.5rem;
+  border: 3px solid var(--gold);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #000;
+}
+
+.service-video video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .services { padding: 6rem 2rem; }
+  .services h2 { font-size: 2.5rem;}
+  .service-cards {grid-template-columns: 1fr; }
+  .service-card-featured {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+  .service-video { margin: 0;}
+}
